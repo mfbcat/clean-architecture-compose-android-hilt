@@ -4,13 +4,21 @@ import android.os.Bundle
 import androidx.activity.ComponentActivity
 import androidx.activity.compose.setContent
 import androidx.activity.enableEdgeToEdge
-import androidx.compose.foundation.layout.fillMaxSize
+import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.padding
+import androidx.compose.material3.BottomAppBar
 import androidx.compose.material3.Scaffold
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.getValue
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.tooling.preview.Preview
+import androidx.compose.ui.unit.dp
+import androidx.navigation.compose.NavHost
+import androidx.navigation.compose.composable
+import androidx.navigation.compose.currentBackStackEntryAsState
+import androidx.navigation.compose.rememberNavController
+import com.artech.insurances.ui.BottomNavigationBar
 import com.artech.insurances.ui.theme.InsurancesTheme
 
 class MainActivity : ComponentActivity() {
@@ -18,12 +26,49 @@ class MainActivity : ComponentActivity() {
         super.onCreate(savedInstanceState)
         enableEdgeToEdge()
         setContent {
-            InsurancesTheme {
-                Scaffold(modifier = Modifier.fillMaxSize()) { innerPadding ->
-                    Greeting(
-                        name = "Android",
-                        modifier = Modifier.padding(innerPadding)
+            InsuranceApp()
+        }
+    }
+}
+
+@Composable
+fun InsuranceApp(){
+
+    InsurancesTheme {
+
+        val navController = rememberNavController()
+        val currentBackStack by navController.currentBackStackEntryAsState()
+        val currentDestination = currentBackStack?.destination
+        val currentScreen =
+            insuranceAppScreens.find { it.route == currentDestination?.route } ?: Home
+
+        Scaffold(
+            bottomBar = {
+                BottomAppBar(
+                    modifier = Modifier.height(120.dp)
+                ) {
+                    BottomNavigationBar(
+                        navController = navController
                     )
+                }
+            }
+        ) { innerPadding ->
+            NavHost(
+                navController = navController,
+                startDestination = Home.route,
+                modifier = Modifier.padding(innerPadding)
+            ) {
+                composable(route = Home.route) {
+                    ScreenHome()
+                }
+                composable(route = Policies.route) {
+                    ScreenPolicies()
+                }
+                composable(route = Claims.route) {
+                    ScreenClaims()
+                }
+                composable(route = Profile.route) {
+                    ScreenProfile()
                 }
             }
         }
@@ -31,17 +76,54 @@ class MainActivity : ComponentActivity() {
 }
 
 @Composable
-fun Greeting(name: String, modifier: Modifier = Modifier) {
-    Text(
-        text = "Hello $name!",
-        modifier = modifier
-    )
+fun ScreenHome() {
+    Text("Screen home")
+}
+
+@Composable
+fun ScreenPolicies() {
+    Text("Screen policies")
+}
+
+@Composable
+fun ScreenClaims() {
+    Text("Screen claims")
+}
+
+@Composable
+fun ScreenProfile() {
+    Text("Screen profile")
+}
+
+
+@Preview(showBackground = true)
+@Composable
+fun ScreenHomePreview() {
+    InsurancesTheme {
+        ScreenHome()
+    }
 }
 
 @Preview(showBackground = true)
 @Composable
-fun GreetingPreview() {
+fun ScreenPoliciesPreview() {
     InsurancesTheme {
-        Greeting("Android")
+        ScreenPolicies()
+    }
+}
+
+@Preview(showBackground = true)
+@Composable
+fun ScreenClaimsPreview() {
+    InsurancesTheme {
+        ScreenClaims()
+    }
+}
+
+@Preview(showBackground = true)
+@Composable
+fun ScreenProfilePreview() {
+    InsurancesTheme {
+        ScreenProfile()
     }
 }
