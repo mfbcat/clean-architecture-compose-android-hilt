@@ -17,8 +17,8 @@ private val DarkColorScheme = darkColorScheme(
 )
 
 private val LightColorScheme = lightColorScheme(
-    primary = Purple40,
-    secondary = PurpleGrey40,
+    primary = LightBlue,
+    secondary = DarkRed,
     tertiary = DarkYellow
 
     /* Other default colors to override
