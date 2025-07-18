@@ -3,6 +3,12 @@
 All major changes implemented to this project will be documented in this file.
 Usually with a Jira ticket number or with a short explanation while there is no Jira project in place.
 
+## release 0.1 - 18.07.2025
+
+Added Jetpack compose App from AS template
+Added bottom navigation as per specification
+Added modules to project
+Moved policies basic screen from main app module to policies module
 
 
 
