@@ -11,7 +11,7 @@ plugins {
 
 android {
     namespace = "com.artech.usecase"
-    compileSdk = 35
+    compileSdk = 36
 
     defaultConfig {
         minSdk = 29
