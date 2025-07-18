@@ -16,3 +16,16 @@ Fixed miscellaneous hilt related problems
 Updated viewModel to read from repository
 Initial, basic display of three policies
 
+## release 0.3 - 18.07.2025
+
+Updatest header bar with app name, logo and screen
+Added launcher icons
+Added PolicyCard used to display each InsurancePolicy
+Added Read More / Read less button with animation
+Added Junit Test
+Added REQUIREMENTS.md
+Code cleanup
+
+# End of project at release 0.3 as per specifications on 18.07.2025 
+
+
