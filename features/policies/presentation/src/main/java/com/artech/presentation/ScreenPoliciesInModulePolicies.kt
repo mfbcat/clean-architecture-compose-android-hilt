@@ -4,8 +4,11 @@ import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.Row
+import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.padding
+import androidx.compose.foundation.rememberScrollState
+import androidx.compose.foundation.verticalScroll
 import androidx.compose.material3.Text
 import androidx.hilt.navigation.compose.hiltViewModel // For hiltViewModel()
 import androidx.compose.runtime.Composable
@@ -21,6 +24,7 @@ import androidx.lifecycle.compose.currentStateAsState
 import com.artech.domain.InsurancePolicy
 import com.artech.domain.PolicyFilter
 import com.artech.domain.PolicyStatus
+import com.artech.presentation.ui.PolicyCard
 
 @Composable
 fun ScreenPoliciesInModulePolicies() {
@@ -42,22 +46,19 @@ fun ScreenPolicies(policyViewModel: PolicyViewModel) {
         }
     }
 
+    val scrollState = rememberScrollState()
+
     Box() {
-        Column {
+        Column(modifier = Modifier
+            .fillMaxSize()
+            .padding(4.dp)
+            .verticalScroll(scrollState)) {
 
             Text("There are $policyCount policies")
 
             if ((policyCount != 0) && (userPolicies.isNotEmpty())) {
                 for (policy in userPolicies) {
-                    Row(
-                        modifier = Modifier
-                            .padding(16.dp)
-                            .fillMaxWidth(),
-                        horizontalArrangement = Arrangement.SpaceBetween
-                    ) {
-                        Text("Name ${policy.name}")
-                        Text("Id: ${policy.id}")
-                    }
+                    PolicyCard(policy)
                 }
             }
         }

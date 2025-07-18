@@ -3,6 +3,7 @@ package com.artech.data
 import com.artech.domain.InsurancePolicy
 import com.artech.domain.PoliciesRepository
 import com.artech.domain.PolicyFilter
+import com.artech.domain.PolicyFrequency
 import com.artech.domain.PolicyStatus
 import kotlinx.coroutines.flow.Flow
 import kotlinx.coroutines.flow.flow
@@ -21,9 +22,9 @@ class PoliciesRepositoryDemoImpl() : PoliciesRepository {
             startDate = LocalDate.parse("2018-12-12"),
             maturityDate = LocalDate.parse("2018-12-12"),
             sumAssured = 1_000,
-            premiumFrequency = 1,
-            lastPremiumPaid = LocalDate.parse("2018-12-12"),
-            nextPremiumAmount = 10
+            premiumFrequency = PolicyFrequency.YEARLY,
+            lastPremiumPaid = 1_000,
+            nextPremiumAmount = 1_000
         ),
         InsurancePolicy(
             id = 2,
@@ -34,9 +35,9 @@ class PoliciesRepositoryDemoImpl() : PoliciesRepository {
             startDate = LocalDate.parse("2018-12-12"),
             maturityDate = LocalDate.parse("2018-12-12"),
             sumAssured = 1_000,
-            premiumFrequency = 1,
-            lastPremiumPaid = LocalDate.parse("2018-12-12"),
-            nextPremiumAmount = 10
+            premiumFrequency = PolicyFrequency.YEARLY,
+            lastPremiumPaid = 2_000,
+            nextPremiumAmount = 2_000
         ),
         InsurancePolicy(
             id = 3,
@@ -47,12 +48,11 @@ class PoliciesRepositoryDemoImpl() : PoliciesRepository {
             startDate = LocalDate.parse("2018-12-12"),
             maturityDate = LocalDate.parse("2018-12-12"),
             sumAssured = 1_000,
-            premiumFrequency = 1,
-            lastPremiumPaid = LocalDate.parse("2018-12-12"),
-            nextPremiumAmount = 10
+            premiumFrequency = PolicyFrequency.YEARLY,
+            lastPremiumPaid = 3_000,
+            nextPremiumAmount = 3_000
         ),
     )
-
 
     override fun getUserPolicies(userId: Int, filter: PolicyFilter?): Flow<List<InsurancePolicy>> {
         return flow {

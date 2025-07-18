@@ -30,6 +30,7 @@ import androidx.navigation.compose.rememberNavController
 import com.artech.insurances.ui.BottomNavigationBar
 import com.artech.insurances.ui.theme.InsurancesTheme
 import com.artech.presentation.ScreenPoliciesInModulePolicies
+import com.artech.presentation.ui.DetailRow
 import dagger.hilt.android.AndroidEntryPoint
 
 @AndroidEntryPoint
@@ -102,20 +103,19 @@ fun InsuranceApp() {
 
 @Composable
 fun ScreenHome() {
-    Text("Screen home")
+    DetailRow(label = "Screen home", "")
 }
 
 
 @Composable
 fun ScreenClaims() {
-    Text("Screen claims")
+    DetailRow(label = "Screen claims", "")
 }
 
 @Composable
 fun ScreenProfile() {
-    Text("Screen profile")
+    DetailRow(label ="Screen profile", "")
 }
-
 
 @Preview(showBackground = true)
 @Composable
