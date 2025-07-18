@@ -1,3 +1,10 @@
+/*
+ * Copyright (c) Marc Farssac, 2025
+ * marc.farssac@mfb.cat
+ * https://www.mfb.cat
+ *
+ */
+
 package com.artech.domain
 
 import java.time.LocalDate
