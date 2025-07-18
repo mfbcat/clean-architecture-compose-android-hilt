@@ -65,4 +65,12 @@ dependencies {
     testImplementation(libs.junit)
     androidTestImplementation(libs.androidx.junit)
     androidTestImplementation(libs.androidx.espresso.core)
+
+    testImplementation(libs.junit.jupiter.api) //Check latest version
+    testRuntimeOnly(libs.junit.jupiter.engine)
+
+    // Mockito for mocking dependencies
+    testImplementation(libs.mockito.core) //Check latest version
+    testImplementation(libs.mockito.junit.jupiter) // For JUnit 5 integration
+
 }
