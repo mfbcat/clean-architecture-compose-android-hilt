@@ -41,14 +41,15 @@ android {
             freeCompilerArgs.add("-opt-in=kotlin.RequiresOptIn")
         }
     }
-
-    buildFeatures {
-        compose = true
-    }
 }
 
 dependencies {
 
+    implementation(project(":features:policies:domain"))
+    implementation(project(":features:policies:data"))
+    implementation(project(":features:policies:presentation"))
+
+    implementation(libs.runtime)
     implementation(libs.androidx.core.ktx)
     implementation(libs.androidx.lifecycle.runtime.ktx)
     implementation(libs.androidx.activity.compose)
@@ -68,7 +69,6 @@ dependencies {
 
     // Testing dependencies
     androidTestImplementation(libs.androidx.core.testing)
-    androidTestImplementation(libs.androidx.navigation.testing)
     androidTestImplementation(libs.androidx.espresso.core)
 
 }
