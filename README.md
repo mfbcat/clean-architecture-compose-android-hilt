@@ -33,6 +33,7 @@ The `NavHost` component is located in the app module for centralized navigation.
 *   **Dependency Injection (Hilt/Koin):** Managing dependencies between modules and classes.
 *   **Navigation Compose:** Handling navigation between screens.
 *   **Coroutines:** For asynchronous programming.
+*   **Android Studio:** For asynchronous programming.
 
 ## Setup
 
@@ -82,4 +83,5 @@ Contributions are welcome! Please follow these guidelines:
 ## License
 
 MIT License, Apache License 2.0
-Copyright (c) 2025 Marc Farssac
+Copyright (c) 2025 Marc Farssac, email: [marc.farssac@mfb.cat](mailto: marc.farssac@mfb.cat)
+[https://www.mfb.cat](https://www.mfb.cat)
