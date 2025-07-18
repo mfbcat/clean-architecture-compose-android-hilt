@@ -1,7 +1,6 @@
 package com.artech.domain
 
 import java.time.LocalDate
-import java.util.Date
 
 data class InsurancePolicy(
     val id: Int,
