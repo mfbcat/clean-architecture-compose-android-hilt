@@ -20,6 +20,7 @@ import androidx.navigation.compose.currentBackStackEntryAsState
 import androidx.navigation.compose.rememberNavController
 import com.artech.insurances.ui.BottomNavigationBar
 import com.artech.insurances.ui.theme.InsurancesTheme
+import com.artech.presentation.ScreenPolicies
 
 class MainActivity : ComponentActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
@@ -80,10 +81,6 @@ fun ScreenHome() {
     Text("Screen home")
 }
 
-@Composable
-fun ScreenPolicies() {
-    Text("Screen policies")
-}
 
 @Composable
 fun ScreenClaims() {
