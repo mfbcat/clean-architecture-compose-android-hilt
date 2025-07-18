@@ -20,8 +20,10 @@ import androidx.navigation.compose.currentBackStackEntryAsState
 import androidx.navigation.compose.rememberNavController
 import com.artech.insurances.ui.BottomNavigationBar
 import com.artech.insurances.ui.theme.InsurancesTheme
-import com.artech.presentation.ScreenPolicies
+import com.artech.presentation.ScreenPoliciesInModulePolicies
+import dagger.hilt.android.AndroidEntryPoint
 
+@AndroidEntryPoint
 class MainActivity : ComponentActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
@@ -63,7 +65,7 @@ fun InsuranceApp(){
                     ScreenHome()
                 }
                 composable(route = Policies.route) {
-                    ScreenPolicies()
+                    ScreenPoliciesInModulePolicies()
                 }
                 composable(route = Claims.route) {
                     ScreenClaims()
@@ -105,7 +107,7 @@ fun ScreenHomePreview() {
 @Composable
 fun ScreenPoliciesPreview() {
     InsurancesTheme {
-        ScreenPolicies()
+        ScreenPoliciesInModulePolicies()
     }
 }
 

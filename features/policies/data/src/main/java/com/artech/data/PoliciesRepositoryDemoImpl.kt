@@ -28,7 +28,7 @@ class PoliciesRepositoryDemoImpl() : PoliciesRepository {
         InsurancePolicy(
             id = 2,
             name = "Policy 2",
-            number = 1,
+            number = 2,
             status = PolicyStatus.ACTIVE,
             nextPremiumDue = LocalDate.parse("2018-02-02"),
             startDate = LocalDate.parse("2018-12-12"),
@@ -41,7 +41,7 @@ class PoliciesRepositoryDemoImpl() : PoliciesRepository {
         InsurancePolicy(
             id = 3,
             name = "Policy 3",
-            number = 1,
+            number = 3,
             status = PolicyStatus.ACTIVE,
             nextPremiumDue = LocalDate.parse("2018-03-03"),
             startDate = LocalDate.parse("2018-12-12"),
