@@ -40,13 +40,6 @@ android {
             freeCompilerArgs.add("-opt-in=kotlin.RequiresOptIn")
         }
     }
-    buildFeatures {
-        compose = true
-    }
-
-    composeOptions {
-        kotlinCompilerExtensionVersion = "1.5.14" // Or the latest version
-    }
 }
 
 dependencies {
@@ -59,7 +52,12 @@ dependencies {
     ksp(libs.hilt.android.compiler)
 
     implementation(libs.androidx.lifecycle.viewmodel.ktx)
-
+    implementation(libs.ui)
+    implementation(libs.material3)
+    debugImplementation(libs.ui.tooling.preview)
+    debugImplementation(libs.ui.tooling)
+    implementation(libs.androidx.core.ktx)  //Required dependency
+    implementation(libs.androidx.lifecycle.runtime.ktx) //Required dependency
 
     implementation(libs.androidx.core.ktx)
     implementation(libs.androidx.appcompat)
@@ -67,4 +65,12 @@ dependencies {
     testImplementation(libs.junit)
     androidTestImplementation(libs.androidx.junit)
     androidTestImplementation(libs.androidx.espresso.core)
+
+    testImplementation(libs.junit.jupiter.api) //Check latest version
+    testRuntimeOnly(libs.junit.jupiter.engine)
+
+    // Mockito for mocking dependencies
+    testImplementation(libs.mockito.core) //Check latest version
+    testImplementation(libs.mockito.junit.jupiter) // For JUnit 5 integration
+
 }

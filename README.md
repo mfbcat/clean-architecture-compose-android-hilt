@@ -2,11 +2,31 @@
 
 ## Overview
 
-The application demonstrates how to display Policies in a basic Policy Summary screen as per [the specification](https://artechconsultancy.com/mobile-app-developer-task/)
+The application demonstrates how to display Policies in a basic Policy Summary screen as per [the specification](REQUIREMENTS.md)
 
 It is built using Jetpack Compose and follows a modular architecture with Clean Architecture principles implemented within each feature module.
 To ensure complete independence between modules, this architecture embraces self-contained layers within each feature, despite the potential for code duplication. 
 This design choice empowers individual developers or teams to work in isolation and allows for focused, independent module testing.
+
+The code in this project covers the specifications being the last release rel 0.3. A similar approach for the other bottom navigation screens shall be used. However this has not been implemented in the delivered release 0.3
+
+## Android Studio
+
+This app has been built using the following Android Studio version:
+
+Android Studio Narwhal | 2025.1.1 Patch 1
+Build #AI-251.25410.109.2511.13752376, built on July 9, 2025
+Runtime version: 21.0.6+-13391695-b895.109 amd64
+VM: OpenJDK 64-Bit Server VM by JetBrains s.r.o.
+Toolkit: sun.awt.windows.WToolkit
+Windows 11.0
+GC: G1 Young Generation, G1 Concurrent GC, G1 Old Generation
+Memory: 4096M
+Cores: 16
+Registry:
+ide.experimental.ui=true
+com.android.studio.ml.activeModel=com.android.studio.ml.AidaModel
+
 
 ## Architecture
 
@@ -83,5 +103,5 @@ Contributions are welcome! Please follow these guidelines:
 ## License
 
 MIT License, Apache License 2.0
-Copyright (c) 2025 Marc Farssac, email: [marc.farssac@mfb.cat](mailto: marc.farssac@mfb.cat)
-[https://www.mfb.cat](https://www.mfb.cat)
+Copyright (c) 2025 Marc Farssac, email: (marc.farssac@mfb.cat)[mailto: marc.farssac@mfb.cat]
+(https://www.mfb.cat)[https://www.mfb.cat]

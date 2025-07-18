@@ -11,7 +11,7 @@ data class InsurancePolicy(
     val startDate: LocalDate,
     val maturityDate: LocalDate,
     val sumAssured: Int,
-    val premiumFrequency: Int,
-    val lastPremiumPaid: LocalDate?,
+    val premiumFrequency: PolicyFrequency,
+    val lastPremiumPaid: Int,
     val nextPremiumAmount: Int
 )

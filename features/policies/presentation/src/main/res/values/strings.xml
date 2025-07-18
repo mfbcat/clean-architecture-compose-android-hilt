@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="start_date">Start Date</string>
+    <string name="maturity_date">Maturity Date</string>
+    <string name="sum_assured">Sum Assured</string>
+    <string name="premium_frequency">Premium Frequency</string>
+    <string name="last_premium_paid">Last Premium Paid</string>
+    <string name="next_premium_amount">Next Premium Amount</string>
+    <string name="read_more">Read more</string>
+    <string name="read_less">Read less</string>
+    <string name="policy_number">Policy Number:</string>
+    <string name="policy_status">Policy Status:</string>
+    <string name="next_premium_due">Next Premium Due:</string>
+</resources>

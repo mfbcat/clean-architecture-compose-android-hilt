@@ -5,7 +5,7 @@ import com.artech.domain.PoliciesRepository
 import com.artech.domain.PolicyFilter
 import kotlinx.coroutines.flow.Flow
 
-class PoliciesRepositoryImpl() : PoliciesRepository {
+class PoliciesRepositoryImpl : PoliciesRepository {
     override fun getUserPolicies(userId: Int, filter: PolicyFilter?): Flow<List<InsurancePolicy>> {
          TODO("Not yet implemented")
     }
