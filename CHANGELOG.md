@@ -10,5 +10,9 @@ Added bottom navigation as per specification
 Added modules to project
 Moved policies basic screen from main app module to policies module
 
+## release 0.2 - 18.07.2025
 
+Fixed miscellaneous hilt related problems
+Updated viewModel to read from repository
+Initial, basic display of three policies
 
