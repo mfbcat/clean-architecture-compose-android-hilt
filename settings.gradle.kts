@@ -21,4 +21,9 @@ dependencyResolutionManagement {
 
 rootProject.name = "Insurances"
 include(":app")
- 
+include(":core")
+include(":features:policies")
+include(":features:policies:domain")
+include(":features:policies:data")
+include(":features:policies:presentation")
+include(":features:policies:domain:usecase")
