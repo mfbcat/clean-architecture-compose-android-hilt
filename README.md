@@ -83,5 +83,5 @@ Contributions are welcome! Please follow these guidelines:
 ## License
 
 MIT License, Apache License 2.0
-Copyright (c) 2025 Marc Farssac, email: [marc.farssac@mfb.cat](mailto: marc.farssac@mfb.cat)
-[https://www.mfb.cat](https://www.mfb.cat)
+Copyright (c) 2025 Marc Farssac, email: (marc.farssac@mfb.cat)[mailto: marc.farssac@mfb.cat]
+(https://www.mfb.cat)[https://www.mfb.cat]

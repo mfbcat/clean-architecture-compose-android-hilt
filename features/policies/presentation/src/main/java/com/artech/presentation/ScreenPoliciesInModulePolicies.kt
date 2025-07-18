@@ -50,7 +50,7 @@ fun ScreenPolicies(policyViewModel: PolicyViewModel) {
 
     val scrollState = rememberScrollState()
 
-    Box() {
+    Box {
         Column(modifier = Modifier
             .fillMaxSize()
             .padding(4.dp)

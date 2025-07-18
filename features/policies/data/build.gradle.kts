@@ -56,8 +56,8 @@ dependencies {
     implementation(libs.material3)
     debugImplementation(libs.ui.tooling.preview)
     debugImplementation(libs.ui.tooling)
-    implementation(libs.androidx.core.ktx.v190)  //Required dependency
-    implementation(libs.androidx.lifecycle.runtime.ktx.v262) //Required dependency
+    implementation(libs.androidx.core.ktx)  //Required dependency
+    implementation(libs.androidx.lifecycle.runtime.ktx) //Required dependency
 
     implementation(libs.androidx.core.ktx)
     implementation(libs.androidx.appcompat)
