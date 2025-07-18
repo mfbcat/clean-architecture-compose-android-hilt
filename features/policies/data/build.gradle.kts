@@ -40,13 +40,6 @@ android {
             freeCompilerArgs.add("-opt-in=kotlin.RequiresOptIn")
         }
     }
-    buildFeatures {
-        compose = true
-    }
-
-    composeOptions {
-        kotlinCompilerExtensionVersion = "1.5.14" // Or the latest version
-    }
 }
 
 dependencies {
@@ -59,7 +52,12 @@ dependencies {
     ksp(libs.hilt.android.compiler)
 
     implementation(libs.androidx.lifecycle.viewmodel.ktx)
-
+    implementation(libs.ui)
+    implementation(libs.material3)
+    debugImplementation(libs.ui.tooling.preview)
+    debugImplementation(libs.ui.tooling)
+    implementation(libs.androidx.core.ktx.v190)  //Required dependency
+    implementation(libs.androidx.lifecycle.runtime.ktx.v262) //Required dependency
 
     implementation(libs.androidx.core.ktx)
     implementation(libs.androidx.appcompat)
