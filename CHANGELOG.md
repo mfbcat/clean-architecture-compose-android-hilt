@@ -32,6 +32,11 @@ Add screen title to Destinations interface
 Display Screen title "My policies" in policies screen
 Remove extra colon from string resources
 
-# End of project at release 0.4 as per specifications on 24.07.2025 
+## release 0.5 - 24.07.2025
+
+Update "Read more" string resource to "Read More" as per spec
+Remove "Read less" as this was not specified
+
+# End of project at release 0.5 as per specifications on 24.07.2025 
 
 
