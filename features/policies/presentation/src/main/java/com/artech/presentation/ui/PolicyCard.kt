@@ -70,7 +70,7 @@ fun PolicyCard(policy: InsurancePolicy) {
                 IconButton(onClick = { expanded = !expanded }) {
                     Icon(
                         imageVector = Icons.Filled.ArrowDropDown,
-                        contentDescription = stringResource(R.string.read_less),
+                        contentDescription = stringResource(R.string.read_more),
                         modifier = Modifier.rotate(if (expanded) 180f else 0f)
                     )
                 }
@@ -136,7 +136,7 @@ fun PolicyCard(policy: InsurancePolicy) {
                             horizontalArrangement = Arrangement.End
                         ) {
                             Button(onClick = { expanded = !expanded }) {
-                                val buttonText = stringResource(R.string.read_less)
+                                val buttonText = stringResource(R.string.read_more)
                                 Text(
                                     text = buttonText,
                                     fontWeight = FontWeight.Bold,
