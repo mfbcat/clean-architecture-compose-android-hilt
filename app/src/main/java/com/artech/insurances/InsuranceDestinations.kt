@@ -22,6 +22,7 @@ package com.artech.insurances
 
 sealed interface InsurancesDestination {
     val route: String
+    val title: String
 }
 
 /**
@@ -29,18 +30,22 @@ sealed interface InsurancesDestination {
  */
 data object Home : InsurancesDestination {
     override val route = "home"
+    override val title = "Home"
 }
 
 data object Policies : InsurancesDestination {
     override val route = "policies"
+    override val title = "My Policies"
 }
 
 data object Claims : InsurancesDestination {
     override val route = "claims"
+    override val title = "Claims"
 }
 
 data object Profile : InsurancesDestination {
     override val route = "profile"
+    override val title = "Profiles"
 }
 
 val insuranceAppScreens = listOf(Home, Policies, Claims, Profile)
