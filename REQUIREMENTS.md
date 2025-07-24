@@ -2,7 +2,7 @@
 
 ## 1. Objective
 
-Build a basic Policy Summary screen in a mobile app (iOS or Android) to demonstrate technical skills.
+Build a multi module App with JetPack Compose and a Clean Code architecture, separating layers. 
 
 ## 2. Requirements
 
