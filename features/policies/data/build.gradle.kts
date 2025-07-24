@@ -10,7 +10,7 @@ plugins {
 }
 
 android {
-    namespace = "com.artech.data"
+    namespace = "com.mfb.data"
     compileSdk = 36
 
     defaultConfig {

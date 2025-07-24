@@ -10,11 +10,11 @@ plugins {
 }
 
 android {
-    namespace = "com.artech.insurances"
+    namespace = "com.mfb.insurances"
     compileSdk = 36
 
     defaultConfig {
-        applicationId = "com.artech.insurances"
+        applicationId = "com.mfb.insurances"
         minSdk = 29
         targetSdk = 36
         versionCode = 1
