@@ -8,7 +8,7 @@ It is built using Jetpack Compose and follows a modular architecture with Clean 
 To ensure complete independence between modules, this architecture embraces self-contained layers within each feature, despite the potential for code duplication. 
 This design choice empowers individual developers or teams to work in isolation and allows for focused, independent module testing.
 
-The code in this project covers the specifications being the last release rel 0.3. A similar approach for the other bottom navigation screens shall be used. However this has not been implemented in the delivered release 0.3
+The code in this project covers the specifications being the last release rel 0.4. A similar approach for the other bottom navigation screens shall be used. However this has not been implemented in the delivered release 0.3
 
 ## Android Studio
 

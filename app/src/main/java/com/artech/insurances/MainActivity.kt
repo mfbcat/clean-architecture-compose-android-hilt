@@ -64,7 +64,7 @@ fun InsuranceApp() {
         Scaffold(
             topBar = {
                 TopAppBar(
-                    title = { Text("Insurances App | $currentScreen") },
+                    title = { Text("Insurances App | ${currentScreen.title}") },
                     navigationIcon = {
                         IconButton(onClick = { /* Handle navigation icon click */ }) {
                             Image(
