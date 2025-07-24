@@ -26,6 +26,12 @@ Added Junit Test
 Added REQUIREMENTS.md
 Code cleanup
 
-# End of project at release 0.3 as per specifications on 18.07.2025 
+## release 0.4 - 24.07.2025
+
+Add screen title to Destinations interface
+Display Screen title "My policies" in policies screen
+Remove extra colon from string resources
+
+# End of project at release 0.4 as per specifications on 24.07.2025 
 
 
