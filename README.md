@@ -1,14 +1,14 @@
-# Insurances App
+# Multi Module App with Clean Code Layers
 
 ## Overview
 
-The application demonstrates how to display Policies in a basic Policy Summary screen as per [the specification](REQUIREMENTS.md)
+The application features a JetPack Compose multi module application using clean code layers as per [the specification](REQUIREMENTS.md)
 
 It is built using Jetpack Compose and follows a modular architecture with Clean Architecture principles implemented within each feature module.
 To ensure complete independence between modules, this architecture embraces self-contained layers within each feature, despite the potential for code duplication. 
 This design choice empowers individual developers or teams to work in isolation and allows for focused, independent module testing.
 
-The code in this project covers the specifications being the last release rel 0.3. A similar approach for the other bottom navigation screens shall be used. However this has not been implemented in the delivered release 0.3
+This is a project template showing the architecture rather than a finalized app.
 
 ## Android Studio
 
@@ -103,5 +103,5 @@ Contributions are welcome! Please follow these guidelines:
 ## License
 
 MIT License, Apache License 2.0
-Copyright (c) 2025 Marc Farssac, email: (marc.farssac@mfb.cat)[mailto: marc.farssac@mfb.cat]
-(https://www.mfb.cat)[https://www.mfb.cat]
+Copyright (c) 2025 Marc Farssac, email: [marc.farssac@mfb.cat](mailto: marc.farssac@mfb.cat)
+[https://www.mfb.cat](https://www.mfb.cat)
