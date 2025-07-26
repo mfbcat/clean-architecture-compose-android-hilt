@@ -1,4 +1,4 @@
-package com.artech.core
+package com.mfb.core
 
 import org.junit.Test
 

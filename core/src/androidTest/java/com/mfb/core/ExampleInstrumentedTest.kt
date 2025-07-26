@@ -1,4 +1,4 @@
-package com.artech.core
+package com.mfb.core
 
 import androidx.test.platform.app.InstrumentationRegistry
 import androidx.test.ext.junit.runners.AndroidJUnit4
