@@ -35,7 +35,10 @@ import androidx.navigation.compose.rememberNavController
 import com.mfb.insurances.R
 import com.mfb.insurances.ui.BottomNavigationBar
 import com.mfb.insurances.ui.theme.InsurancesTheme
+import com.mfb.presentation.ScreenClaimsInModuleClaims
+import com.mfb.presentation.ScreenHomeInModuleHome
 import com.mfb.presentation.ScreenPoliciesInModulePolicies
+import com.mfb.presentation.ScreenProfileInModuleProfile
 import com.mfb.presentation.ui.DetailRow
 import dagger.hilt.android.AndroidEntryPoint
 
@@ -91,43 +94,29 @@ fun InsuranceApp() {
                 modifier = Modifier.padding(innerPadding)
             ) {
                 composable(route = Home.route) {
-                    ScreenHome()
+                    ScreenHomeInModuleHome()
                 }
                 composable(route = Policies.route) {
                     ScreenPoliciesInModulePolicies()
                 }
                 composable(route = Claims.route) {
-                    ScreenClaims()
+                    ScreenClaimsInModuleClaims()
                 }
                 composable(route = Profile.route) {
-                    ScreenProfile()
+                    ScreenProfileInModuleProfile()
                 }
             }
         }
     }
 }
 
-@Composable
-fun ScreenHome() {
-    DetailRow(label = stringResource(R.string.screen_home), "")
-}
 
-
-@Composable
-fun ScreenClaims() {
-    DetailRow(label = stringResource(R.string.screen_claims), "")
-}
-
-@Composable
-fun ScreenProfile() {
-    DetailRow(label = stringResource(R.string.screen_profile), "")
-}
 
 @Preview(showBackground = true)
 @Composable
 fun ScreenHomePreview() {
     InsurancesTheme {
-        ScreenHome()
+        ScreenHomeInModuleHome()
     }
 }
 
@@ -143,7 +132,7 @@ fun ScreenPoliciesPreview() {
 @Composable
 fun ScreenClaimsPreview() {
     InsurancesTheme {
-        ScreenClaims()
+        ScreenClaimsInModuleClaims()
     }
 }
 
@@ -151,6 +140,6 @@ fun ScreenClaimsPreview() {
 @Composable
 fun ScreenProfilePreview() {
     InsurancesTheme {
-        ScreenProfile()
+        ScreenProfileInModuleProfile()
     }
 }
