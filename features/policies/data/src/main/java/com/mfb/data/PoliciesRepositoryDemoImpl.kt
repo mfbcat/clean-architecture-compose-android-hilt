@@ -1,0 +1,74 @@
+package com.mfb.data
+
+import com.mfb.domain.InsurancePolicy
+import com.mfb.domain.PoliciesRepository
+import com.mfb.domain.PolicyFilter
+import com.mfb.domain.PolicyFrequency
+import com.mfb.domain.PolicyStatus
+import kotlinx.coroutines.flow.Flow
+import kotlinx.coroutines.flow.flow
+import java.time.LocalDate
+
+class PoliciesRepositoryDemoImpl : PoliciesRepository {
+
+    // Hardcoded list of UserPolicies objects
+    private val hardCodedUserPolicies = listOf(
+        InsurancePolicy(
+            id = 1,
+            name = "Policy 1",
+            number = 1,
+            status = PolicyStatus.ACTIVE,
+            nextPremiumDue = LocalDate.parse("2025-01-01"),
+            startDate = LocalDate.parse("2019-01-01"),
+            maturityDate = LocalDate.parse("2023-01-01"),
+            sumAssured = 1_000,
+            premiumFrequency = PolicyFrequency.YEARLY,
+            lastPremiumPaid = 1_000,
+            nextPremiumAmount = 1_000
+        ),
+        InsurancePolicy(
+            id = 2,
+            name = "Policy 2",
+            number = 2,
+            status = PolicyStatus.LAPSED,
+            nextPremiumDue = LocalDate.parse("2025-01-01"),
+            startDate = LocalDate.parse("2019-02-02"),
+            maturityDate = LocalDate.parse("2023-02-02"),
+            sumAssured = 1_000,
+            premiumFrequency = PolicyFrequency.MONTHLY,
+            lastPremiumPaid = 2_000,
+            nextPremiumAmount = 2_000
+        ),
+        InsurancePolicy(
+            id = 3,
+            name = "Policy 3",
+            number = 3,
+            status = PolicyStatus.ACTIVE,
+            nextPremiumDue = LocalDate.parse("2025-03-03"),
+            startDate = LocalDate.parse("2019-03-03"),
+            maturityDate = LocalDate.parse("2023-03-03"),
+            sumAssured = 1_000,
+            premiumFrequency = PolicyFrequency.YEARLY,
+            lastPremiumPaid = 3_000,
+            nextPremiumAmount = 3_000
+        ),
+    )
+
+    override fun getUserPolicies(userId: Int, filter: PolicyFilter?): Flow<List<InsurancePolicy>> {
+        return flow {
+            // Emit the hardcoded list
+            emit(hardCodedUserPolicies)
+        }
+    }
+
+    override fun countUserPolicies(
+        userId: Int,
+        filter: PolicyFilter?
+    ): Flow<List<InsurancePolicy>> {
+        return flow {
+            // Emit the hardcoded list
+            emit(hardCodedUserPolicies)
+        }
+    }
+}
+

@@ -1,7 +1,4 @@
 <resources>
     <string name="app_name">Insurances</string>
-    <string name="screen_home">Screen home</string>
-    <string name="screen_claims">Screen claims</string>
-    <string name="screen_profile">Screen profile</string>
     <string name="app_icon">App Icon</string>
 </resources>

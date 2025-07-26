@@ -1,10 +1,13 @@
-# SPECIFICATIONS.MD - Policy Summary Module
+# Multimodule App with Clean Code Layers specification
 
 ## 1. Objective
 
-Build a basic Policy Summary screen in a mobile app (iOS or Android) to demonstrate technical skills.
+Build a multi module App with JetPack Compose and a Clean Code architecture, separating layers. 
 
 ## 2. Requirements
+
+Add navigation in the main module app. Use modules to display each of the four bottom menu items.
+Leave Home, Claims and Profile empty. For demo purposes build a simple Policies screen as follows.
 
 ### 2.1. Screen: "My Policies"
 

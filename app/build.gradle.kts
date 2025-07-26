@@ -10,15 +10,15 @@ plugins {
 }
 
 android {
-    namespace = "com.artech.insurances"
+    namespace = "com.mfb.insurances"
     compileSdk = 36
 
     defaultConfig {
-        applicationId = "com.artech.insurances"
+        applicationId = "com.mfb.insurances"
         minSdk = 29
         targetSdk = 36
-        versionCode = 1
-        versionName = "1.0"
+        versionCode = 6
+        versionName = "0.6"
 
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
     }
@@ -50,6 +50,18 @@ dependencies {
     implementation(project(":features:policies:domain"))
     implementation(project(":features:policies:data"))
     implementation(project(":features:policies:presentation"))
+
+    implementation(project(":features:home:domain"))
+    implementation(project(":features:home:data"))
+    implementation(project(":features:home:presentation"))
+
+    implementation(project(":features:profile:domain"))
+    implementation(project(":features:profile:data"))
+    implementation(project(":features:profile:presentation"))
+
+    implementation(project(":features:claims:domain"))
+    implementation(project(":features:claims:data"))
+    implementation(project(":features:claims:presentation"))
 
     implementation(libs.hilt.android)
     ksp(libs.hilt.android.compiler)

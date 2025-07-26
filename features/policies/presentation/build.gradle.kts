@@ -10,7 +10,7 @@ plugins {
 }
 
 android {
-    namespace = "com.artech.presentation"
+    namespace = "com.mfb.presentation"
     compileSdk = 36
 
     defaultConfig {
