@@ -1,14 +1,12 @@
-# Insurances App
+# Multimodule App with Clean Code Layers
 
 ## Overview
 
-The application demonstrates how to display Policies in a basic Policy Summary screen as per [the specification](REQUIREMENTS.md)
+The application demonstrates how to add modules for the different App UI features.
 
 It is built using Jetpack Compose and follows a modular architecture with Clean Architecture principles implemented within each feature module.
 To ensure complete independence between modules, this architecture embraces self-contained layers within each feature, despite the potential for code duplication. 
 This design choice empowers individual developers or teams to work in isolation and allows for focused, independent module testing.
-
-The code in this project covers the specifications being the last release rel 0.4. A similar approach for the other bottom navigation screens shall be used. However this has not been implemented in the delivered release 0.3
 
 ## Android Studio
 
@@ -44,6 +42,21 @@ Within each feature module, the Clean Architecture layers are structured as foll
 
 The `NavHost` component is located in the app module for centralized navigation.
 
+## Branching model
+
+This project utilizes the Gitflow branching model for a structured development workflow.
+
+The master branch reflects the latest stable release, with each version tagged for easy access. 
+All development happens on the develop branch, which contains the most recent changes.
+When a release is planned, a release branch is created from develop for final preparations. 
+Once ready, it is merged into both master (to create a new release) and back into develop to incorporate any last-minute fixes. 
+Feature development occurs in separate feature-* branches.
+
+This model ensures a clean and maintainable history. 
+
+For a detailed summary of changes in each release, please refer to the CHANGELOG.md file. 
+You can find all official releases and their corresponding tags in the "Releases" section of this repository.
+
 ## Technologies
 
 *   **Jetpack Compose:** Modern UI toolkit for building native Android UIs.
@@ -53,7 +66,7 @@ The `NavHost` component is located in the app module for centralized navigation.
 *   **Dependency Injection (Hilt/Koin):** Managing dependencies between modules and classes.
 *   **Navigation Compose:** Handling navigation between screens.
 *   **Coroutines:** For asynchronous programming.
-*   **Android Studio:** For asynchronous programming.
+*   **Android Studio:** Latest release on June 2025
 
 ## Setup
 
@@ -103,5 +116,5 @@ Contributions are welcome! Please follow these guidelines:
 ## License
 
 MIT License, Apache License 2.0
-Copyright (c) 2025 Marc Farssac, email: (marc.farssac@mfb.cat)[mailto: marc.farssac@mfb.cat]
-(https://www.mfb.cat)[https://www.mfb.cat]
+Copyright (c) 2025 Marc Farssac, email: [marc.farssac@mfb.cat](mailto: marc.farssac@mfb.cat)
+[https://www.mfb.cat](https://www.mfb.cat)

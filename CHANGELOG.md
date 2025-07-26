@@ -37,6 +37,9 @@ Remove extra colon from string resources
 Update "Read more" string resource to "Read More" as per spec
 Remove "Read less" as this was not specified
 
-# End of project at release 0.5 as per specifications on 24.07.2025 
+# release 0.6 - 26.7.2025 
 
+Update App module with Profile screen in module Screen
+Update App module with Home screen in module Home
+Update App module with Claims screen in module claims
 
