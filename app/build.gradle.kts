@@ -51,6 +51,18 @@ dependencies {
     implementation(project(":features:policies:data"))
     implementation(project(":features:policies:presentation"))
 
+    implementation(project(":features:home:domain"))
+    implementation(project(":features:home:data"))
+    implementation(project(":features:home:presentation"))
+
+    implementation(project(":features:profile:domain"))
+    implementation(project(":features:profile:data"))
+    implementation(project(":features:profile:presentation"))
+
+    implementation(project(":features:claims:domain"))
+    implementation(project(":features:claims:data"))
+    implementation(project(":features:claims:presentation"))
+
     implementation(libs.hilt.android)
     ksp(libs.hilt.android.compiler)
 
